@@ -18,7 +18,7 @@ Then, choose the applications to build:
     `cmake -D BUILD=MMG3D ..`
 
 ## Compilation
-Just run the `make` command in the **Mmg/build/** directory.
+Just run the `make` command in the **_Mmg/build/_** directory.
 
 ## Installation
-Run the `make install` command in the **Mmg/build/** directory.  
+Run the `make install` command in the **_Mmg/build/_** directory.  
