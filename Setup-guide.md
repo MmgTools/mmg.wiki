@@ -10,7 +10,7 @@ First, you need to create a directory for the temporary files of CMake:
 Then, choose the applications to build:
   * to build both the **mmgs** and **mmg3d** applications:   
     `cmake ..`  
-    or
+    or  
     `cmake -D BUILD=MMG ..`  
   * to build only the **mmgs** application:  
     `cmake -D BUILD=MMGS ..`  
