@@ -3,22 +3,40 @@ The **Mmg** project uses the **CMake** build system. It requires at least the **
 
 ## Configuration
 First, you need to create a directory for the temporary files of CMake:  
-  `cd Mmg`  
+  `cd mmg`  
   `mkdir build`  
   `cd build`
 
-Then, choose the applications to build:
-  * to build both the **mmgs** and **mmg3d** applications:   
+Then, configure the project:  
     `cmake ..`  
-    or  
-    `cmake -D BUILD=MMG ..`  
-  * to build only the **mmgs** application:  
-    `cmake -D BUILD=MMGS ..`  
-  * to build only the **mmg3d** application:  
-    `cmake -D BUILD=MMG3D ..`
 
 ## Compilation
-Just run the `make` command in the **_Mmg/build/_** directory.
+Just run the `make` command with suitable arguments in the **_mmg/build/_** directory:
+  * to build both the **mmgs** and the **mmg3d** applications:  
+    `make`
+  * to build only the **mmgs** application:  
+    `make mmgs`
+  * to build only the **mmg3d** application:  
+    `make mmg3d`
 
 ## Installation
-Run the `make install` command in the **_Mmg/build/_** directory.  
+By default, the **mmg** applications and libraries are installed onto the **_/usr/local_** folder. Thus,
+ root access may be required for the installation operation:
+  * first, try to install with default permissions:  
+    `make install` 
+  * if errors occurs:  
+    * if you are root, try to use the root permissions:  
+      `sudo make install`
+    * if you have no root access, change the installation location. It requires to modify the project configuration.  
+    For example, to set the installation location to the **_~/myappli/_** folder:  
+      `cmake -D CMAKE_INSTALL_PREFIX=~/myappli`  
+      `make install`  
+
+If we call **_MMG_PATH_** the installation directory for **mmg**:
+  * you will find the **mmgs** and **mmg3d** applications in the **_MMG_PATH/bin_** folder;
+  * the **mmg3d** libraries in the **_MMG_PATH/lib_** folder;
+  * and the **mmg** header files in the **_MMG_PATH/include_** folder.
+
+Note that the **_MMG_PATH/bin_** directory must be available in your PATH. If not, you need to add it:  
+  `export PATH=MMG_PATH/bin:$PATH`  
+If you have multiple installations of **mmg** in different directories, remember that your system uses the first executable that he find. Thus, after the previous export, the **mmg** applications of the **_MMG_PATH/bin_** folder are used before the **mmg** applications of the directories listed in the PATH environment variable. 
