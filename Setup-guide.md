@@ -39,4 +39,4 @@ If we call **_MMG_PATH_** the installation directory for **mmg**:
 
 Note that the **_MMG_PATH/bin_** directory must be available in your PATH. If not, you need to add it:  
   `export PATH=MMG_PATH/bin:$PATH`  
-If you have multiple installations of **mmg** in different directories, remember that your system uses the first executable that he find. Thus, after the previous export, the **mmg** applications of the **_MMG_PATH/bin_** folder are used before the **mmg** applications of the directories listed in the PATH environment variable. 
+If you have multiple installations of **mmg** in different directories, remember that your system uses the first executable that he find. Thus, after the previous export, the **mmg** applications of the **_MMG_PATH/bin_** folder are used before the **mmg** applications found in the /usr/local/bin directory.
