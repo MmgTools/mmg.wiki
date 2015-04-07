@@ -1,5 +1,5 @@
 # Setup guide
-The **Mmg** project uses the **CMake** build system. It requires at least the **CMake-3.0.0** release. In the following, we assume that you've clone or forked the **Mmg** repository  in the **_Mmg/_** directory.
+The **Mmg** project uses the **CMake** build system. It requires at least the **CMake-3.0.0** release. In the following, we assume that you've clone or forked the **mmg** repository  in the **_mmg/_** directory.
 
 ## Configuration
 First, you need to create a directory for the temporary files of CMake:  
@@ -20,8 +20,9 @@ Just run the `make` command with suitable arguments in the **_mmg/build/_** dire
     `make mmg3d`
 
 ## Installation
-By default, the **mmg** applications and libraries are installed onto the **_/usr/local_** folder. Thus,
- root access may be required for the installation operation:
+The **mmg** applications, libraries and headers are installed onto the directory indicated in the **CMAKE_INSTALL_PREFIX** CMake's variable. This variable defaults to **_/usr/local_**.
+
+Thus, root access may be required for the installation operation:
   * first, try to install with default permissions:  
     `make install` 
   * if errors occurs:  
@@ -32,11 +33,12 @@ By default, the **mmg** applications and libraries are installed onto the **_/us
       `cmake -D CMAKE_INSTALL_PREFIX=~/myappli`  
       `make install`  
 
-If we call **_MMG_PATH_** the installation directory for **mmg**:
-  * you will find the **mmgs** and **mmg3d** applications in the **_MMG_PATH/bin_** folder;
-  * the **mmg3d** libraries in the **_MMG_PATH/lib_** folder;
-  * and the **mmg** header files in the **_MMG_PATH/include_** folder.
+  * you will find the **mmgs** and **mmg3d** applications in the **_$CMAKE_INSTALL_PREFIX/bin_** folder;
+  * the **mmg3d** libraries in the **_$CMAKE_INSTALL_PREFIX/lib_** folder;
+  * and the **mmg** header files in the **_$CMAKE_INSTALL_PREFIX/include_** folder.
 
-Note that the **_MMG_PATH/bin_** directory must be available in your PATH. If not, you need to add it:  
-  `export PATH=MMG_PATH/bin:$PATH`  
-If you have multiple installations of **mmg** in different directories, remember that your system uses the first executable that he find. Thus, after the previous export, the **mmg** applications of the **_MMG_PATH/bin_** folder are used before the **mmg** applications found in the /usr/local/bin directory.
+Note that the **_$CMAKE_INSTALL_PREFIX/bin_** directory must be available in your PATH. If not, you need to add it:  
+  `export PATH=$CMAKE_INSTALL_PREFIX/bin:$PATH`  
+If you have multiple installations of **mmg** in various directories, remember that your system uses the first executable that he find. Thus, after the previous export, the **mmg** applications of the **_$CMAKE_INSTALL_PREFIX/bin_** folder are used before the **mmg** applications found in the /usr/local/bin directory.
+
+## Outputs
