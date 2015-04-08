@@ -34,7 +34,7 @@ For example, the following command turns the project in debug mode, enables the 
 cmake -D CMAKE_BUILD_TYPE=Debug -D LIBMMG3D5_SHARED=ON -D USE__SCOTCH=OFF ..
 ```
 
-### Default configuration
+### Default configuration options
 By default:
   * the project is configured in release mode;
   * it uses **SCOTCH** library if it is found;
@@ -98,7 +98,7 @@ Depending on your configuration options, the **mmg** project compilation may pro
   * the **libmmg3d.so** or **libmmg3d.dylib** shared library;
   * the **libmmg3d_example0_a**, **libmmg3d_example0_b**, **libmmg3d_example1**, **libmmg3d_example2**, **libmmg3d_example3**, **libmmg3d_fortran_a** and **libmmg3d_fortran_b** applications.
 
-### Output locations
+### Outputs locations
 In this section we denote by **$CMAKE_INSTALL_PREFIX** the value of the **CMAKE_INSTALL_PREFIX** CMake's variable (so in our previous example, $CMAKE_INSTALL_PREFIX refers to the **_~/myappli_** folder).
 
 | **_Output_**                   | **_Location_**                        |
