@@ -1,4 +1,4 @@
-#Setup guide plop
+#Setup guide
 ##[I/ Configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#i-configuration)
   * [Basic configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#basic-configuration)
   * [Advanced configuration: main options](https://github.com/MmgTools/Mmg/wiki/Setup-guide#advanced-configuration-main-options)
