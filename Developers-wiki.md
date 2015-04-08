@@ -112,11 +112,9 @@ Note that the [installation step](https://github.com/MmgTools/Mmg/wiki/Setup-gui
  |  **_doc/doxygen/mmg3d/html_**   | **mmg3d** documentation  |
 
 # Pull requests
-**mmg** is an open source project so your contributions are welcome. You can help us to improve:
-  * the project wiki;
-  * the **mmg** applications through:
-    * bug fixes;
-    * features development.
+**mmg** is an open source project so your contributions are welcome. You can help us to improve the **mmg** applications through:
+  * bug fixes;
+  * features development.
 
 The steps to contribute to the **mmg** project are detailed in the next paragraphs.
 
@@ -131,11 +129,7 @@ To see your work included in the project, please:
     * run the continuous integration test before opening any pull request.
   * agree to license your work under the [GNU Lesser General Public License](https://raw.githubusercontent.com/MmgTools/mmg/master/LICENSE).
 
-## II/ Contribute
-### Documentation contribution
-Coming soon…
-
-### Software contribution
+## II/ Software contribution
 To contribute to the **mmg** software:
   * 1. fork the project on [GitHub](github.com) and clone your fork:  
 ```Shell
