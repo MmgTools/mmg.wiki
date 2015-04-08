@@ -23,4 +23,4 @@
 
 ##[Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#pull-requests)
   * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#i-read-carefully-and-agree-the-following-paragraph)
-  * [II/ Contribute](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#ii-contribute)
+  * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki#ii-software-contribution)
