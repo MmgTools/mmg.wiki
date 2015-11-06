@@ -74,7 +74,7 @@ sudo make install
 > **Example:**  
 > For example, to set the installation location to the **_~/myappli/_** folder:  
 > ```CMake  
-> cmake -D CMAKE_INSTALL_PREFIX=~/myappli  
+> cmake -D CMAKE_INSTALL_PREFIX=~/myappli ..
 > make install
 > ```
 
