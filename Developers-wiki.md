@@ -3,11 +3,13 @@
   1. We assume that you have **Doxygen** installed.
 
   2. Inside your build directory, run:
-    * the `make doc` command to compile both the **mmg3d** and the **mmgs** documentations;
+    * the `make doc` command to compile both the **mmg2d**, **mmg3d** and the **mmgs** documentations;
+    * the `make mmg2d_doc`command to compile the **mmg2d** documentation;
     * the `make mmgs_doc` command to compile the **mmgs** documentation;
     * the `make mmg3d_doc`command to compile the **mmg3d** documentation.
 
   3. The developers documentation is now available:
+    * open up the **_doc/Doxygen/mmg2d/html/index.html_** file to see the **mmg2d** documentation;
     * open up the **_doc/Doxygen/mmgs/html/index.html_** file to see the **mmgs** documentation;
     * open up the **_doc/Doxygen/mmg3d/html/index.html_** file to see the **mmg3d** documentation.
    
@@ -26,14 +28,17 @@ You can enable or disable some tests using the following CMake's variables:
 
 | **_Variable name_**  | **_Object_**                      | **_Authorized values and effects_**      |
 |----------------------|-----------------------------------|-------------------------|----------------|
+| MMG2D_CI              | enable or disable the **mmg2d** tests  |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | MMG3D_CI             | enable or disable the **mmg3d** tests |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | MMGS_CI              | enable or disable the **mmgs** tests  |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
-| TEST_LIBMMG3D        | enable or disable the library tests   |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| TEST_LIBMMG3D        | enable or disable the tests for the mmg3d library  |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| TEST_LIBMMG2D        | enable or disable the tests for the mmg2d library  |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| TEST_LIBMMGS        | enable or disable the tests for the mmgs library   |  <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 
 > Example:  
-> The following command configure **CTest** to run only the **mmg3d** and the library tests:
+> The following command configure **CTest** to run only the **mmg3d** application and library tests:
 > ```Shell
-> cmake -D MMGS_CI=OFF -D TEST_LIBMMG3D=ON ..
+> cmake -D TEST_LIBMMG3D=ON ..
 > ```
 
 # Project's tree
@@ -57,33 +62,67 @@ The **mmg** project is organized as follows:
  |---------------------|----------------|
  | **_doc/Doxygen/mmg3d_** | **Doxygen** documentation for **mmg3d** |
  | **_doc/Doxygen/mmgs_**  | **Doxygen** documentation for **mmgs**  |
+ | **_doc/Doxygen/mmg2d_**  | **Doxygen** documentation for **mmg2d**  |
  
 [doc]: https://github.com/MmgTools/mmg/tree/master/doc
 
-  * the [**_libexamples_**][libexamples] directory contains examples to use the **mmg** libraries. For now, only the **mmg3d** API functions are implemented so all examples are related to **mmg3d**. They are available under the **_libexamples/mmg3d_** subfolder:
+  * the [**_libexamples_**][libexamples] directory contains examples to use the **mmg** libraries. The **_libexamples/mmg3d_** subfolder contains the examples related to the mmg3d library, the **_libexamples/mmg2d_** subfolder contains the examples related to the mmg2d library, the **_libexamples/mmgs_** subfolder contains the examples related to the mmgs library and the **_libexamples/mmg_** subfolder contains the examples related to the use of the mmg library (that gathers the three others libraries).
 
  | **Subfolder**     | **Contents** | **Additional informations** |
  |---------------------|----------------|------------------------------|
- | **_libexamples/mmg3d/example0/_**    | two basic examples of the use of the **mmg3d** library | [README.md][e0] | 
- | **_libexamples/mmg3d/example0_fortran/_** | same basic examples but for a **Fortran** developer | [README.md][e0f] |
- | **_libexamples/mmg3d/example1/_** | move quickly from a call to the **mmg3d4** library to a call to the new **mmg3d** library (release 5.x.x) | [README.md][e1] |
- | **_libexamples/mmg3d/example2/_** | advanced used of the **mmg3d** library | [README.md][e2] |
+ | **_libexamples/mmg/example0/_**    | basic example of the use of the **mmg** library for 2d and 3d surface and volume adaptation test cases | [README.md][e4] | 
+ | **_libexamples/mmg/example0_fortran/_** | same basic example but for a **Fortran** developer | [README.md][e4f] |
+ | **_libexamples/mmg2d/adaptation_example0/_**    | two basic examples of the use of the **mmg2d** library for an adaptation test case | [README.md][e5] | 
+ | **_libexamples/mmg2d/adaptation_example0_fortran/_** | basic example of the use of the **mmg2d** library for a **Fortran** developer | [README.md][e5f] |
+ | **_libexamples/mmg2d/adaptation_example1/_** | advanced used of the **mmg2d** library for an adaptation example | [README.md][e6] |
+ | **_libexamples/mmg2d/squareGeneration_example2/_** | advanced used of the **mmg2d** library for a mesh generation test case | [README.md][e7] |
+ | **_libexamples/mmgs/adaptation_example0/_**    | basic example of the use of the **mmgs** library for an adaptation test case | [README.md][e8] | 
+ | **_libexamples/mmgs/adaptation_example0_fortran/_** | same basic example but for a **Fortran** developer | [README.md][e8f] |
+ | **_libexamples/mmgs/adaptation_example1/_** | advanced used of the **mmgs** library for an adaptation example | [README.md][e9] |
+ | **_libexamples/mmg3d/adaptation_example0/_**    | two basic examples of the use of the **mmg3d** library for an adaptation test case | [README.md][e0] | 
+ | **_libexamples/mmg3d/adaptation_example0_fortran/_** | same basic examples but for a **Fortran** developer | [README.md][e0f] |
+ | **_libexamples/mmg3d/adaptation_example1/_** | move quickly from a call to the **mmg3d4** library to a call to the new **mmg3d** library (release 5.x.x) | [README.md][e1] |
+ | **_libexamples/mmg3d/adaptation_example2/_** | advanced used of the **mmg3d** library for an adaptation example | [README.md][e2] |
+ | **_libexamples/mmg3d/IsosurfDiscretization_example0/_** | basic example of the use of the **mmg3d** library for a level-set discretization| [README.md][e3] |
+
 
 [libexamples]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d
-[d0]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/example0
-[e0]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/example0/README.md
-[d0f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/example0_fortran
-[e0f]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/example0_fortran/README.md
-[d1]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/example1
-[e1]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/example1/README.md
-[d2]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/example2
-[e2]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/example2/README.md
+[d0]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example0
+[e0]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/adaptation_example0/README.md
+[d0f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example0_fortran
+[e0f]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/adaptation_example0_fortran/README.md
+[d1]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example1
+[e1]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/adaptation_example1/README.md
+[d2]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example2
+[e2]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/adaptation_example2/README.md
+[d3]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/IsosurfDiscretization_example0
+[e3]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/IsosurfDiscretization_example0/README.md
+[d4]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg/example0
+[e4]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg/example0/README.md
+[d4f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg/example0_fortran
+[e4f]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg/example0_fortran/README.md
+[d5]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg2d/adaptation_example0
+[e5]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg2d/adaptation_example0/README.md
+[d5f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg2d/adaptation_example0_fortran
+[e5f]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg2d/adaptation_example0_fortran/README.md
+[d6]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg2d/adaptation_example1
+[e6]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg2d/adaptation_example1/README.md
+[d7]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg2d/squareGeneration_example2
+[e7]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg2d/squareGeneration_example2/README.md
+[d8]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmgs/adaptation_example0
+[e8]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmgs/adaptation_example0/README.md
+[d8f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmgs/adaptation_example0_fortran
+[e8f]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmgs/adaptation_example0_fortran/README.md
+[d9]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmgs/adaptation_example1
+[e9]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmgs/adaptation_example1/README.md
+
 
   * the [**_src_**][src] folder contains the applications sources:
 
  | **Subfolder**     | **Contents** |
  |---------------------|----------------|
- | **_src/common_**    | files used by both **mmgs** and **mmg3d** |
+ | **_src/common_**    | files used by both **mmg2d**, **mmgs** and **mmg3d** |
+ | **_src/mmg2d_**     | files dedicated to the **mmg2d** application |
  | **_src/mmgs_**      | files dedicated to the **mmgs** application |
  | **_src/mmg3d_**     | files dedicated to the **mmg3d** application |
 
@@ -108,6 +147,7 @@ Note that the [installation step](https://github.com/MmgTools/Mmg/wiki/Setup-gui
 
  | **Subfolder**                   | **Contents**             |
  |---------------------------------|--------------------------|
+ |  **_doc/doxygen/mmg2d/html_**   | **mmg2d** documentation  |
  |  **_doc/doxygen/mmgs/html_**    | **mmgs** documentation   |
  |  **_doc/doxygen/mmg3d/html_**   | **mmg3d** documentation  |
 
