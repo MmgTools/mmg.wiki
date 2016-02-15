@@ -70,8 +70,8 @@ The **mmg** project is organized as follows:
 
  | **Subfolder**     | **Contents** | **Additional informations** |
  |---------------------|----------------|------------------------------|
- | **_libexamples/mmg/example0/_**    | basic example of the use of the **mmg** library for 2d and 3d surface and volume adaptation test cases | [README.md][e4] | 
- | **_libexamples/mmg/example0_fortran/_** | same basic example but for a **Fortran** developer | [README.md][e4f] |
+ | **_libexamples/mmg/example0/_**    | basic example of the use of the **mmg** library for 2d and 3d surface and volume adaptation test cases |  | 
+ | **_libexamples/mmg/example0_fortran/_** | same basic example but for a **Fortran** developer |  |
  | **_libexamples/mmg2d/adaptation_example0/_**    | two basic examples of the use of the **mmg2d** library for an adaptation test case | [README.md][e5] | 
  | **_libexamples/mmg2d/adaptation_example0_fortran/_** | basic example of the use of the **mmg2d** library for a **Fortran** developer | [README.md][e5f] |
  | **_libexamples/mmg2d/adaptation_example1/_** | advanced used of the **mmg2d** library for an adaptation example | [README.md][e6] |
