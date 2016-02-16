@@ -165,7 +165,7 @@ To see your work included in the project, please:
   * do not perform code refactoring;
   * adopt our coding conventions:
     * use our indentation convention (2 spaces instead of tabulations);
-    * write accurate **Doxygen** comments (see for example the documentation of the [mmg_API_functions.c](https://raw.githubusercontent.com/MmgTools/mmg/master/src/common/API_functions.c) file);
+    * write accurate **Doxygen** comments (see for example the documentation of the [API_functions.c](https://raw.githubusercontent.com/MmgTools/mmg/master/src/common/API_functions.c) file);
     * write accurate commit messages;
     * run the continuous integration test before opening any pull request.
   * agree to license your work under the [GNU Lesser General Public License](https://raw.githubusercontent.com/MmgTools/mmg/master/LICENSE).
