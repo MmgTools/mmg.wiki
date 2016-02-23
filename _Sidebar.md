@@ -26,10 +26,13 @@
   * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki#ii-software-contribution)
 
 #Tools for library users
-##[I/ Find the mmg libraries using CMake](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-find-the-mmg-libraries-using-cmake)
+##[I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
+###[1) Using CMake](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#1-link-with-the-mmg-libraries-using-cmake)
   * [FindMmg.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmgcmake-package)
   * [FindMmg2d.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmg2dcmake-package)
   * [FindMmgs.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmgscmake-package)
-  * [FindMmg3d.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmg3dcmake-package)
+  * [FindMmg3d.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmg3dcmake-package)  
+
+###[2) In command line](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#2-link-with-the-mmg-libraries-in-command-line)  
 
 ##[II/ Libraries usage](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#ii-usage-examples)
