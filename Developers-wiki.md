@@ -86,7 +86,7 @@ The **mmg** project is organized as follows:
  | **_libexamples/mmg3d/IsosurfDiscretization_example0/_** | basic example of the use of the **mmg3d** library for a level-set discretization| [README.md][e3] |
 
 
-[libexamples]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d
+[libexamples]: https://github.com/MmgTools/mmg/tree/master/libexamples
 [d0]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example0
 [e0]: https://raw.githubusercontent.com/MmgTools/mmg/master/libexamples/mmg3d/adaptation_example0/README.md
 [d0f]: https://github.com/MmgTools/mmg/tree/master/libexamples/mmg3d/adaptation_example0_fortran
