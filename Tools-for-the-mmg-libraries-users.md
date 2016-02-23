@@ -1,5 +1,4 @@
-# Tools for library users
-## I/ Find the mmg libraries using CMake
+# I/ Find the mmg libraries using CMake
 
 You can use:
   * the [**_FindMmg.cmake_**](https://github.com/MmgTools/mmg/blob/develop/cmake/tools/FindMmg.cmake) file to automatically find the **mmg library**;
@@ -57,5 +56,5 @@ To link a program named **YOUR_TARGET** with the mmg3d library using CMake, just
  TARGET_LINK_LIBRARIES( ${YOUR_TARGET} ${MMG3D_LIBRARY})
  ```
 
-## II/ Usage examples
+# II/ Usage examples
 You can find examples of the use of the **mmg** libraries in the [**_libexamples_**][libexamples] subfolder (see the [projects source tree](https://github.com/MmgTools/mmg/wiki/Developers-wiki#projects-source-tree) section of the wiki for the description of the **_libexamples_** directory).
