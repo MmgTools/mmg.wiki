@@ -83,7 +83,7 @@ Don't forget to include the mmg3d library headers to your program:
 ## 2) Link with the mmg libraries in command line
 We supposed in the following that:
   * you want to compile a program with only one file, the **_main.c_** file;
-  * the mmg libraries are installed in the **_usr/local_** directory (default configuration);
+  * the mmg libraries are installed in the **_usr/local/lib_** directory and the header files in the **_usr/local/include_** one (default configuration);
   * the scotch library is installed in the **_\<SCOTCH_PATH\>_** directory.
 
 Here we use the example of the mmg3d library.  
@@ -110,4 +110,4 @@ Don't forget to include the mmg3d library headers to your program:
 ```
 
 # II/ Usage examples
-You can find examples of the use of the **mmg** libraries in the [**_libexamples_**][libexamples] subfolder (see the [projects source tree](https://github.com/MmgTools/mmg/wiki/Developers-wiki#projects-source-tree) section of the wiki for the description of the **_libexamples_** directory).
+You can find examples of the use of the **mmg** libraries in the [**_libexamples_**](https://github.com/MmgTools/mmg/tree/master/libexamples) subfolder (see the [projects source tree](https://github.com/MmgTools/mmg/wiki/Developers-wiki#projects-source-tree) section of the wiki for the description of the **_libexamples_** directory).
