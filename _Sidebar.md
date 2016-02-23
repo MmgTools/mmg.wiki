@@ -24,3 +24,12 @@
 ##[Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#pull-requests)
   * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#i-read-carefully-and-agree-the-following-paragraph)
   * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki#ii-software-contribution)
+
+#Tools for library users
+##[I/ Find the mmg libraries using CMake](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-find-the-mmg-libraries-using-cmake)
+  * [FindMmg.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmgcmake-package)
+  * [FindMmg2d.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmg2dcmake-package)
+  * [FindMmgs.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmgscmake-package)
+  * [FindMmg3d.cmake package](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#findmmg3dcmake-package)
+
+##[II/ Libraries usage](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#ii-usage-examples)
