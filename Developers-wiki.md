@@ -196,7 +196,7 @@ git pull upstream develop
 ```
   * 6. if you want, you can push your feature branch up to your repository:  
 ```Shell
-git push origin my feature
+git push origin myfeature
 ```
   * 7. contribute to the code. Don't forget to regularly merge the upstream develop branch into your feature branch:  
 `git pull upstream develop`
