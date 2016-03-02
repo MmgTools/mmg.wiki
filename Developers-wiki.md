@@ -174,7 +174,7 @@ To see your work included in the project, please:
 To contribute to the **mmg** software:
   * 1. fork the project on [GitHub](github.com) and clone your fork:  
 ```Shell
-git clone https://github/<username>/mmg
+git clone https://github.com/<username>/mmg
 ```
   * 2. checkout the **develop** branch and assign the original **mmg** repository to a remote named upstream:  
 ```Shell
