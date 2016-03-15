@@ -13,17 +13,17 @@
   * [Outputs locations](https://github.com/MmgTools/Mmg/wiki/Setup-guide#output-locations)
 
 #Developers wiki
-##[Developers tools](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#developers-tools)
-  * [Doxygen documentation](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#doxygen-documentation)
-  * [Continuous integration tests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#continuous-integration-tests)
+##[Developers tools](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-tools)
+  * [Doxygen documentation](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-tools#doxygen-documentation)
+  * [Continuous integration tests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Developers-tools#continuous-integration-tests)
 
-##[Project's tree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#projects-tree)
-  * [Project's source tree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#projects-source-tree)
-  * [Created directories](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#created-directories)
+##[Project's tree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Project's-tree)
+  * [Project's source tree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Project's-tree#projects-source-tree)
+  * [Created directories](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Project's-tree#created-directories)
 
-##[Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#pull-requests)
-  * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki#i-read-carefully-and-agree-the-following-paragraph)
-  * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki#ii-software-contribution)
+##[Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests)
+  * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests#i-read-carefully-and-agree-the-following-paragraph)
+  * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Pull-requests#ii-software-contribution)
 
 #Tools for library users
 ##[I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
