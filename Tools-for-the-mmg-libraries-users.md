@@ -108,6 +108,17 @@ Don't forget to include the mmg3d library headers to your program:
 ```
 #include "mmg/mmg3d/libmmg3d.h"
 ```
+## Fortran users
+Note that depending on the extension of your fortran's files (and on your compiler), you may need to enable the preprocessing step to link with the **Mmg** libraries.
+
+For example, **gfortran** enables automatically the preprocessing for **.F90** files but not for **.f90** ones. 
+Thus, to compile the **_main.f90_** file that use the **Mmg** API functions, you must add the **-cpp** option to **gfortran**:
+```
+gfortran -cpp main.f90 -lmmg3d -lscotch -lscotcherr -lm
+```
+
+Please refers to your compiler documentation for further information
+
 
 # II/ Usage examples
 You can find examples of the use of the **mmg** libraries in the [**_libexamples_**](https://github.com/MmgTools/mmg/tree/master/libexamples) subfolder (see the [projects source tree](https://github.com/MmgTools/mmg/wiki/Developers-wiki#projects-source-tree) section of the wiki for the description of the **_libexamples_** directory).
