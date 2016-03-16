@@ -117,7 +117,7 @@ Thus, to compile the **_main.f90_** file that use the **Mmg** API functions, you
 gfortran -cpp main.f90 -lmmg3d -lscotch -lscotcherr -lm
 ```
 
-Please refers to your compiler documentation for further information
+Please refers to your compiler documentation for further informations.
 
 
 # II/ Usage examples
