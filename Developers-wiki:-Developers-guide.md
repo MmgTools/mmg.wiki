@@ -52,7 +52,7 @@ For example, if the previous function is an API function, its documentation beca
 ### 2) Where
 Please, comments only your functions in the **.c** file, except for the **API**'s functions that must be documentated in the suitable **_libmmg*.h_** file (and only here).
 
-## II/ Memory management: dynamic allocations/unallocations
+## II/ Memory management: dynamic allocations and deallocations
 We need to control the memory consumption in our applications so the memory used by dynamic allocations is counted and updated at each allocation and deallocation.  
 
 Note that with a high verbosity (at least 6), you can check that at the end of the process the memory count is 0.
