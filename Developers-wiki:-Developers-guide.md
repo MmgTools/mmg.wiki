@@ -64,7 +64,7 @@ To make the update of memory consumption easier, we have wrapped the **malloc**,
 | ``ptr = (type *) malloc(size*sizeof(type));``  |  ``_MMG5_SAFE_MALLOC(ptr,size,type);`` |
 | ``ptr = (type *) calloc(size,sizeof(type));``  |  ``_MMG5_SAFE_CALLOC(ptr,size,type);`` |
 | ``ptr = (type *) realloc(ptr,size*sizeof(type));``<br>``if ( high_verbosity )``<br>&nbsp;&nbsp;&nbsp;&nbsp;``printf("  ## Warning:%s:%d: %s reallocation.\n",__FILE__,__LINE__,tab_info);``| ``_MMG5_SAFE_REALLOC(ptr,size,type,tab_info);`` |
-| ``Decrease_memory_count(size); ``<br>``free(ptr); ptr = NULL(); ``| ``_MMG5_DEL_MEM(mesh,ptr,size)``|
+| ``Decrease_memory_count(size); ``<br>``free(ptr); ptr = NULL; ``| ``_MMG5_DEL_MEM(mesh,ptr,size)``|
 
 ### 1) Allocations
 To check that we have enough memory to allocate a pointer of size **_siz_** and to increment the memory counter, you must precede your allocation by a call to the **_MMG5_ADD_MEM(mesh, siz, tab_info, law)** macro.
@@ -86,13 +86,13 @@ _MMG5_SAFE_MALLOC(ptr,5,double);
 ```
 
 ### 2) Deallocations
-To decrement the memory counter, to deallocate your pointer and to leave it pointing toward ``NULL()``, you just need to call the ``MMG5_DEL_MEM(mesh,ptr,siz)`` macro. 
+To decrement the memory counter, to deallocate your pointer and to leave it pointing toward ``NULL``, you just need to call the ``MMG5_DEL_MEM(mesh,ptr,siz)`` macro. 
 
 To deallocate the memory allocated in the previous example, instead of the following code:
 ```c
 Decrease_memory_count(5*sizeof(double));
 free(ptr);
-ptr = NULL();
+ptr = NULL;
 ```
 just write:
 ```c
