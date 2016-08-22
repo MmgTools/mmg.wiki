@@ -2,7 +2,7 @@
 [Setup guide](https://github.com/MmgTools/Mmg/wiki/Setup-guide)  
 The basic configuration options to run the Mmg applications.
 
-[Users wiki](https://team.inria.fr/cardamom/software/wikimmg/)  
+[Users wiki](http://www.mmgtools.org/mmg-remesher-try-mmg/mmg-remesher-tutorials/)  
 How to use our applications and libraries. 
 
 [Developers wiki](https://github.com/MmgTools/Mmg/wiki/Developers-wiki)  
