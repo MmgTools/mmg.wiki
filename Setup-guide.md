@@ -24,14 +24,23 @@ You can customize the project configuration by passing arguments to the `cmake` 
 | **_Variable name_**  | **_Object_**                      | **_Authorized values and effects_**      |
 |----------------------|-----------------------------------|-------------------------|----------------|
 | **CMAKE_BUILD_TYPE** | allow to choose the compiler flags | <table><tr><td>`Release`</td><td>compilation in release mode (add `-O3` flag): fast executable</td></tr><tr><td>`RelWithDebInfo`</td><td>release mode with debug informations (`-O3 -g` flags): a little slower executable</td></tr><tr><td>`Debug`</td><td>debug mode with (`-g` flag): very slow executable</td></tr><tr><td>`MinSizeRel`</td><td>minimum size mode (`-Os` flag): executable of small size</td></tr><tr><td>` `</td><td>empty mode (no flag): slow executable</td></tr></table> |
-| **LIBMMG3D5_STATIC** | enable or disable the static **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
-| **LIBMMG3D5_SHARED** | enable or disable the shared **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG3D_STATIC** | enable or disable the static **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG3D_SHARED** | enable or disable the shared **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG2D_STATIC** | enable or disable the static **mmg2d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG2D_SHARED** | enable or disable the shared **mmg2d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMGS_STATIC** | enable or disable the static **mmgs** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMGS_SHARED** | enable or disable the shared **mmgs** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG_STATIC** | enable or disable the static **mmg** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **LIBMMG_SHARED** | enable or disable the shared **mmg** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | **USE_SCOTCH**       | enable or disable the **SCOTCH** library link              | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | **TEST_LIBMMG3D**    | enable or disable the compilation of examples of the **mmg3d** library usage | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **TEST_LIBMMG2D**    | enable or disable the compilation of examples of the **mmg2d** library usage | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **TEST_LIBMMGS**    | enable or disable the compilation of examples of the **mmgs** library usage | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
+| **TEST_LIBMMG**    | enable or disable the compilation of examples of the **mmg** library usage | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 
 For example, the following command turns the project in debug mode, enables the compilation of the shared **mmg3d** library and disables the use of the **SCOTCH** library:  
 ```CMake
-cmake -D CMAKE_BUILD_TYPE=Debug -D LIBMMG3D5_SHARED=ON -D USE__SCOTCH=OFF ..
+cmake -D CMAKE_BUILD_TYPE=Debug -D LIBMMG3D_SHARED=ON -D USE__SCOTCH=OFF ..
 ```
 
 ### Default configuration options
