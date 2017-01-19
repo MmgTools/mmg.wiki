@@ -117,6 +117,12 @@ Thus, to compile the **_main.f90_** file that use the **Mmg** API functions, you
 gfortran -cpp main.f90 -lmmg3d -lscotch -lscotcherr -lm
 ```
 
+## Linking with dynamic library under Mac OS X
+To avoid trouble with the **rpath** under Mac OS X just add `-Wl,-rpath,/usr/local/lib` to your compilation command line:
+```Shell
+ gcc main.c -I/usr/local/include/ -L/usr/local/lib -lmmg3d -lm -Wl,-rpath,/usr/local/lib
+```
+
 Please refers to your compiler documentation for further informations.
 
 
