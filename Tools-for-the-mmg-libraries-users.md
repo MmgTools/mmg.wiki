@@ -83,7 +83,7 @@ Don't forget to include the mmg3d library headers to your program:
 ## 2) Link with the mmg libraries in command line
 We supposed in the following that:
   * you want to compile a program with only one file, the **_main.c_** file;
-  * the mmg libraries are installed in the **_<LIB\_PATH>_** directory and the header files in the **_<INCLUDE\_PATH>_** one (default configuration);
+  * the mmg libraries are installed in the **_\<LIB_PATH\>_** directory and the header files in the **_\<INCLUDE_PATH\>_** one (default configuration);
   * the scotch library is installed in the **_\<SCOTCH_PATH\>_** directory.
 
 Here we use the example of the mmg3d library.  
@@ -93,15 +93,15 @@ You must compile specifying:
   * the **mmg3d** library name with the **-l** option.
 
 ```Shell
- gcc main.c -I<INCLUDE\_PATH> -L<LIB\_PATH> -L<SCOTCH_PATH> -lmmg3d -lscotch -lscotcherr -lm
+ gcc main.c -I<INCLUDE_PATH> -L<LIB_PATH> -L<SCOTCH_PATH> -lmmg3d -lscotch -lscotcherr -lm
 ```
 Note that mmg uses the math library thus, it may be needed to link with it (**-lm** option). If you have build mmg without scotch, just remove the variables related to it:
 ```Shell
- gcc main.c -I<INCLUDE\_PATH> -L<LIB\_PATH> -lmmg3d -lm
+ gcc main.c -I<INCLUDE_PATH> -L<LIB_PATH> -lmmg3d -lm
 ```
 It may be needed to add the path toward the libraries directory to your **LD_LIBRARY_PATH** environment variable:
 ```
-export LD_LIBRARY_PATH=<LIB\_PATH>:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH=<LIB_PATH>:$LD_LIBRARY_PATH
 ```
 
 Don't forget to include the mmg3d library headers to your program:
@@ -118,9 +118,9 @@ gfortran -cpp main.f90 -lmmg3d -lscotch -lscotcherr -lm
 ```
 
 ## Linking with dynamic library under Mac OS X
-To avoid trouble with the **rpath** under Mac OS X just add `-Wl,-rpath,<LIB\_PATH>` to your compilation command line:
+To avoid trouble with the **rpath** under Mac OS X just add `-Wl,-rpath,<LIB_PATH>` to your compilation command line:
 ```Shell
- gcc main.c -I/usr/local/include/ -L/usr/local/lib -lmmg3d -lm -Wl,-rpath,<LIB\_PATH>
+ gcc main.c -I/usr/local/include/ -L/usr/local/lib -lmmg3d -lm -Wl,-rpath,<LIB_PATH>
 ```
 
 Please refers to your compiler documentation for further informations.
