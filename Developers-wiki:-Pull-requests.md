@@ -7,6 +7,9 @@ The steps to contribute to the **mmg** project are detailed in the next paragrap
 
 ## I/ Read carefully and agree the following paragraph 
 To see your work included in the project, please:
+
+  * agree and fill the [mmg-platform-corporate-contributor-assignment-agreement](https://gist.github.com/Algiane/7a2de89868fc17599e4a98a1b3c22fd7#mmg-platform-corporate-contributor-assignment-agreement-v10) if the intellectual property of the contributed code belongs to your employer or the [mmg-platform-individual-contributor-assignment-agreement](https://gist.github.com/Algiane/7a2de89868fc17599e4a98a1b3c22fd7#mmg-platform-individual-contributor-assignment-agreement-v10) if it belongs to you;
+
   * ask first before implementing any features;
   * do not perform code refactoring;
   * adopt our coding conventions:
