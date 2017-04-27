@@ -104,4 +104,5 @@ Please, use the following configuration in your editor:
   * no tabs;
   * 1 indent = 2 spaces;
   * no trailing whitespaces;
-  * declaration of variables in the top of the function.
+  * declaration of variables in the top of the function;
+  * limit the size of your lines to 80 characters.
