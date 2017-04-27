@@ -98,3 +98,10 @@ just write:
 ```c
 MMG5_DEL_MEM(mesh,ptr,5*sizeof(double));
 ```
+
+### 3) Coding style
+Please, use the following configuration in your editor:
+  * no tabs;
+  * 1 indent = 2 spaces;
+  * no trailing whitespaces;
+  * declaration of variables in the top of the function.
