@@ -104,8 +104,10 @@ Please, use the following configuration in your editor:
   * no tabs;
   * 1 indent = 2 spaces;
   * no trailing whitespaces;
-  * declaration of variables in the top of the function;
   * limit the size of your lines to 80 characters;
+
+Besides, try to respect the following rules:
+  * declaration of variables in the top of the function;
   * do not use exit(), use a return value instead;
   * do not implement void API function;
   * the main library functions returns MMG*_SUCCESS if success, MMG*_LOWFAILURE if fails but we can save the mesh, MMG*_STRONGFAILURE if fails and we can't save a conform mesh; 
