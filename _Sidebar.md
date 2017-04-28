@@ -28,6 +28,7 @@
 ##[Developers guide](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Developers-guide)
   * [I/ Documents your code](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-guide#i-documents-your-code-using-doxygen)
   * [II/ Memory management](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-guide#ii-memory-management-dynamic-allocationsunallocations)
+  * [III/ Coding style](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-guide#iii-coding-style)
 
 #Tools for library users
 ##[I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
