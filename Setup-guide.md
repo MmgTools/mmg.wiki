@@ -51,7 +51,7 @@ By default:
 
 ## II/ Compilation
 Just run the `make` command with suitable arguments in the **_mmg/build/_** directory:
-  * to build both the **mmgs** and the **mmg3d** applications:  
+  * to build both the **mmg2d**, **mmgs** and the **mmg3d** applications:  
 ```CMake
 make
 ```
@@ -59,10 +59,7 @@ make
 ```CMake
 make mmgs
 ```
-  * to build only the **mmg3d** application:  
-```CMake
-make mmg3d
-```
+  * ...
 
 ## III/ Installation
 The **mmg** applications, libraries and headers are installed onto the directory indicated in the **CMAKE_INSTALL_PREFIX** CMake's variable. This variable defaults to **_/usr/local_**.
