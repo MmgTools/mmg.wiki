@@ -1,3 +1,5 @@
+[![Build Status](https://ci.inria.fr/mmg/buildStatus/icon?job=mmg-sonarqube)](https://ci.inria.fr/mmg/job/mmg-sonarqube)
+
 # Quick navigation
 [Setup guide](https://github.com/MmgTools/Mmg/wiki/Setup-guide)  
 The basic configuration options to run the Mmg applications.
