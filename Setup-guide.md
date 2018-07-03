@@ -22,8 +22,8 @@ cmake ..
 You can customize the project configuration by passing arguments to the `cmake` command. The most useful variables that can be set are detailed here.
 
 | **_Variable name_**  | **_Object_**                      | **_Authorized values and effects_**      |
-|----------------------|-----------------------------------|-------------------------|----------------|
-| **CMAKE_BUILD_TYPE** | allow to choose the compiler flags | <table><tr><td>`Release`</td><td>compilation in release mode (add `-O3` flag): fast executable</td></tr><tr><td>`RelWithDebInfo`</td><td>release mode with debug informations (`-O3 -g` flags): a little slower executable</td></tr><tr><td>`Debug`</td><td>debug mode with (`-g` flag): very slow executable</td></tr><tr><td>`MinSizeRel`</td><td>minimum size mode (`-Os` flag): executable of small size</td></tr><tr><td>` `</td><td>empty mode (no flag): slow executable</td></tr></table> |
+|----------------------|-----------------------------------|------------------------------------------|
+| **CMAKE_BUILD_TYPE** | allow to choose the compiler flags| <table><tr><td>`Release`</td><td>compilation in release mode (add `-O3` flag): fast executable</td></tr><tr><td>`RelWithDebInfo`</td><td>release mode with debug informations (`-O3 -g` flags): a little slower executable</td></tr><tr><td>`Debug`</td><td>debug mode with (`-g` flag): very slow executable</td></tr><tr><td>`MinSizeRel`</td><td>minimum size mode (`-Os` flag): executable of small size</td></tr><tr><td>` `</td><td>empty mode (no flag): slow executable</td></tr></table> |
 | **LIBMMG3D_STATIC** | enable or disable the static **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | **LIBMMG3D_SHARED** | enable or disable the shared **mmg3d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
 | **LIBMMG2D_STATIC** | enable or disable the static **mmg2d** library compilation | <table><tr><td>`ON`</td> <td>enabled</td></tr><tr><td> `OFF`</td><td> disabled </td></tr> </table> |
