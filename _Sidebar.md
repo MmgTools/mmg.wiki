@@ -3,6 +3,7 @@
   * [Basic configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#basic-configuration)
   * [Advanced configuration: main options](https://github.com/MmgTools/Mmg/wiki/Setup-guide#advanced-configuration-main-options)
   * [Default configuration options](https://github.com/MmgTools/Mmg/wiki/Setup-guide#default-configuration)
+  * [configure scripts examples](https://github.com/MmgTools/Mmg/wiki/Setup-guide#configure-scripts-examples)
 
 ##[II/ Compilation](https://github.com/MmgTools/Mmg/wiki/Setup-guide#ii-compilation)
 
