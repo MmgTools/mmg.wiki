@@ -49,6 +49,11 @@ By default:
   * it uses **SCOTCH** library if it is found;
   * it builds the static **mmg3d** library (but not the shared one and the examples). 
 
+### Examples of configuration scripts
+You can use configure scripts to make the configuration step easier. You will find here examples of configure scripts for UNIX-like OS and Windows OS.
+[configure script for UNIX-like OS](https://github.com/MmgTools/mmg/wiki/Configure-script-for-CMake-(UNIX-like-OS))
+[configure script for Windows OS](https://github.com/MmgTools/mmg/wiki/Configure-script-for-CMake-(Windows-OS))
+
 ## II/ Compilation
 Just run the `make` command with suitable arguments in the **_mmg/build/_** directory:
   * to build both the **mmg2d**, **mmgs** and the **mmg3d** applications:  
