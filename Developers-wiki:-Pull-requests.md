@@ -41,7 +41,7 @@ git checkout -b myFeature
 ```
   * 5. merge the upstream develop branch into your feature branch:
 ```Shell
-git pull upstream develop
+git merge develop
 ```
   * 6. if you want, you can push your feature branch up to your repository:  
 ```Shell
