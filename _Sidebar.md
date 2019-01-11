@@ -1,15 +1,15 @@
-#Setup guide
-##[I/ Configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#i-configuration)
+# Setup guide
+## [I/ Configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#i-configuration)
   * [Basic configuration](https://github.com/MmgTools/Mmg/wiki/Setup-guide#basic-configuration)
   * [Advanced configuration: main options](https://github.com/MmgTools/Mmg/wiki/Setup-guide#advanced-configuration-main-options)
   * [Default configuration options](https://github.com/MmgTools/Mmg/wiki/Setup-guide#default-configuration)
   * [Examples of configure scripts](https://github.com/MmgTools/Mmg/wiki/Setup-guide#examples-of-configure-scripts)
 
-##[II/ Compilation](https://github.com/MmgTools/Mmg/wiki/Setup-guide#ii-compilation)
+## [II/ Compilation](https://github.com/MmgTools/Mmg/wiki/Setup-guide#ii-compilation)
 
-##[III/ Installation](https://github.com/MmgTools/Mmg/wiki/Setup-guide#iii-installation)
+## [III/ Installation](https://github.com/MmgTools/Mmg/wiki/Setup-guide#iii-installation)
 
-##[Outputs](https://github.com/MmgTools/Mmg/wiki/Setup-guide#outputs)
+## [Outputs](https://github.com/MmgTools/Mmg/wiki/Setup-guide#outputs)
   * [Produced outputs](https://github.com/MmgTools/Mmg/wiki/Setup-guide#produced-outputs)
   * [Outputs locations](https://github.com/MmgTools/Mmg/wiki/Setup-guide#output-locations)
 
