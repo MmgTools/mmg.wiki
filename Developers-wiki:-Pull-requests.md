@@ -1,6 +1,6 @@
 # Pull requests
 **mmg** is an open source project so your contributions are welcome. You can help us to improve the **mmg** applications through:
-  * bug fixes;
+  * bug fixes
   * features development.
 
 The steps to contribute to the **mmg** project are detailed in the next paragraphs.
