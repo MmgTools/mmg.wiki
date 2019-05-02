@@ -128,3 +128,17 @@ Please refers to your compiler documentation for further informations.
 
 # II/ Usage examples
 You can find examples of the use of the **mmg** libraries in the [**_libexamples_**](https://github.com/MmgTools/mmg/tree/master/libexamples) subfolder (see the [projects source tree](https://github.com/MmgTools/mmg/wiki/Developers-wiki#projects-source-tree) section of the wiki for the description of the **_libexamples_** directory).
+
+As the Mmg3d library and API have been developped first, you will find more examples in the **_libexamples/mmg3d_** folder than in the other ones. Note that the APIs of the 3 codes works in the same way except that:
+  * you will have to use the suitable prefix : **MMG3D_** for mmg3d, **MMG2D_** for mmg2d or **MMGS_* for mmgs);
+  * in 2D, the **MMG2D_Set_vertex** function takes 2D coordinates while the **MMGS_Set_vertex** and **MMG3D_Set_vertex** functions takes 3D coordinates.
+  * ...
+
+A short summary of the place to find the informations you need:
+  * **_libexamples/mmg3d/adaptation_example0_** shows how to call the Mmg3d library with using default parameters;
+    *  **_libexamples/mmg3d/adaptation_example0/example0_a_** simply call the mesh adaptation library. Inputs/outputs are done using the API functions that read/write .mesh/.sol files;
+    *  **_libexamples/mmg3d/adaptation_example0/example0_b_** call the adaptation library but inputs/outputs are done using setters and getters to transfer a mesh and a size map already stored in arrays (in the solver structures for example) to Mmg entities by entities.
+ * **_libexamples/mmg3d/adaptation_example0_fortran_** matches the previous examples but for fortran users;
+ * **_libexamples/mmg3d/adaptation_example2_** shows how to customize some of the parameters of Mmg;
+ * **_libexamples/mmg3d/IsosurfDiscretization_example0_** call the library of isovalue discretisation;
+ * **_libexamples/mmg3d/LagrangianMotion_example0_** call the library that perform lagrangian motion.
