@@ -31,6 +31,8 @@
   * [I/ Implemented algorithms](https://www.mmgtools.org/algorithms-overview)
   * [II/ To go further: Research paper describing Mmg3d in detail](https://www.mmgtools.org/mmg-remesher-publications)
 
+## [Get help](https://forum.mmgtools.org/c/developers-help/external-contributors-help/14)
+
 # Tools for library users
 ## [I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
 ### [1) Using CMake](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#1-link-with-the-mmg-libraries-using-cmake)
