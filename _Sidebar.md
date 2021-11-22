@@ -14,6 +14,7 @@
   * [Outputs locations](https://github.com/MmgTools/Mmg/wiki/Setup-guide#output-locations)
 
 # Developers wiki
+## [Before contributing: share your idea](https://forum.mmgtools.org/c/features-wishlist/10)
 ## [Developers tools](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-tools)
   * [Doxygen documentation](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Developers-tools#doxygen-documentation)
   * [Continuous integration tests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Developers-tools#continuous-integration-tests)
@@ -25,6 +26,10 @@
 ## [Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests)
   * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests#i-read-carefully-and-agree-the-following-paragraph)
   * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Pull-requests#ii-software-contribution)
+
+## [Science]
+  * [I/ Implemented algorithms](https://www.mmgtools.org/algorithms-overview)
+  * [II/ To go further: Research paper describing Mmg3d in detail](https://www.mmgtools.org/mmg-remesher-publications)
 
 # Tools for library users
 ## [I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
