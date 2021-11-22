@@ -5,3 +5,4 @@ Here you will find help to contribute to our software:
   * [Pull requests](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests)
   * [Implemented algorithms](https://www.mmgtools.org/algorithms-overview)
   * [To go further: Research paper describing Mmg3d in detail](https://www.mmgtools.org/mmg-remesher-publications)
+  * [Get help](https://forum.mmgtools.org/c/developers-help/external-contributors-help/14)
