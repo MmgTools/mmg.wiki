@@ -27,7 +27,7 @@
   * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests#i-read-carefully-and-agree-the-following-paragraph)
   * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Pull-requests#ii-software-contribution)
 
-## [Science]
+## Science
   * [I/ Implemented algorithms](https://www.mmgtools.org/algorithms-overview)
   * [II/ To go further: Research paper describing Mmg3d in detail](https://www.mmgtools.org/mmg-remesher-publications)
 
