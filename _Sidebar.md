@@ -26,8 +26,6 @@
   * [I/ Read carefully and agree](https://github.com/MmgTools/Mmg/wiki/Developers-wiki:-Pull-requests#i-read-carefully-and-agree-the-following-paragraph)
   * [II/ Software contribution](https://github.com/MmgTools/mmg/wiki/Developers-wiki:-Pull-requests#ii-software-contribution)
 
-## [Developers guide](https://github.com/MmgTools/mmg/blob/master/CONTRIBUTING.md)
-
 # Tools for library users
 ## [I/ Link with the mmg libraries](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#i-link-with-the-mmg-libraries)
 ### [1) Using CMake](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users#1-link-with-the-mmg-libraries-using-cmake)
