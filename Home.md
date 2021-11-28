@@ -11,7 +11,7 @@ Advanced configurations options for developpers and how to contribute to our pro
 [Tools for the libraries users](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users)  
 Useful tools to begin to use the mmg libraries.
 
-[Doxygen documentation](https://mmgtools.github.io/)
+[Doxygen documentation](https://mmgtools.github.io/)  
 Doxygen documentation of last release
 
 # References
