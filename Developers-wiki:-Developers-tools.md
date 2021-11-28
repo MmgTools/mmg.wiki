@@ -1,17 +1,13 @@
 # Developers tools
 ## **Doxygen** documentation
+The Doxygen documentation related to the last release is available on the github pages related to the MmgTools oraganization: https://mmgtools.github.io/
+
+To build locally the Mmg documentation:
   1. We assume that you have **Doxygen** installed.
 
-  2. Inside your build directory, run:
-    * the `make doc` command to compile both the **mmg2d**, **mmg3d** and the **mmgs** documentations;
-    * the `make mmg2d_doc`command to compile the **mmg2d** documentation;
-    * the `make mmgs_doc` command to compile the **mmgs** documentation;
-    * the `make mmg3d_doc`command to compile the **mmg3d** documentation.
-
-  3. The developers documentation is now available:
-    * open up the **_doc/Doxygen/mmg2d/html/index.html_** file to see the **mmg2d** documentation;
-    * open up the **_doc/Doxygen/mmgs/html/index.html_** file to see the **mmgs** documentation;
-    * open up the **_doc/Doxygen/mmg3d/html/index.html_** file to see the **mmg3d** documentation.
+  2. Inside your build directory, run the `make doc` command to compile the project documentation;
+   
+  3. The developers documentation is now available under the `doc` folder of your `build` directory, you just have to open the **_doc/index.html_** file to see it.
    
 ## Continuous integration tests
 ### Basic use
