@@ -14,6 +14,8 @@ To see your work included in the project, please:
   * do not perform code refactoring;
   * adopt our coding conventions:
     * use our indentation convention (2 spaces instead of tabulations);
+    * do not add non significant white spaces (trailing white spaces or white spaces on blank line);
+    * try to modify only things relevant with your PR (do not indent an entire file, even if needed, for example);
     * write accurate **Doxygen** comments (see for example the documentation of the [API_functions.c](https://raw.githubusercontent.com/MmgTools/mmg/master/src/common/API_functions.c) file);
     * write accurate commit messages;
     * run the continuous integration test before opening any pull request.
