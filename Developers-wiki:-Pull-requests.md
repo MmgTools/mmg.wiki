@@ -27,29 +27,19 @@ To contribute to the **mmg** software:
 ```Shell
 git clone https://github.com/<username>/mmg
 ```
-  * 2. checkout the **develop** branch and assign the original **mmg** repository to a remote named upstream:  
+  * 2. And assign the original **mmg** repository to a remote named upstream:  
 ```Shell
-git checkout develop  
 git remote add upstream https://github.com/MmgTools/mmg
 ```
-  * 3. get the last changes from branch develop of the upstream in your own develop branch:
+  * 3. Create a new branch to develop your feature from the `develop` branch of the `upstream` repository:
 ```Shell
-git checkout develop  
-git pull upstream develop
+git checkout -b feature/myFeature upstream/develop
 ```
-  * 4. create a new branch to develop your feature:
-```Shell
-git checkout -b myFeature
-```
-  * 5. merge the upstream develop branch into your feature branch:
-```Shell
-git merge develop
-```
-  * 6. if you want, you can push your feature branch up to your repository:  
+  * 4. If you want, you can push your feature branch up to your repository:  
 ```Shell
 git push origin myfeature
 ```
-  * 7. contribute to the code. Don't forget to regularly merge the upstream develop branch into your feature branch:  
+  * 5. Contribute to the code. Don't forget to regularly merge the upstream develop branch into your feature branch:  
 `git pull upstream develop`
  to avoid painful merge after huge modifications;
   * 8. open a [pull request](https://github.com/MmgTools/mmg/pulls) with title and detailed description.
