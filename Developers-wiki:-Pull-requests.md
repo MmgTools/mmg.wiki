@@ -42,4 +42,4 @@ git push origin myfeature
   * 5. Contribute to the code. Don't forget to regularly merge the upstream develop branch into your feature branch:  
 `git pull upstream develop`
  to avoid painful merge after huge modifications;
-  * 8. open a [pull request](https://github.com/MmgTools/mmg/pulls) with title and detailed description.
+  * 6. open a [pull request](https://github.com/MmgTools/mmg/pulls) with title and detailed description.
