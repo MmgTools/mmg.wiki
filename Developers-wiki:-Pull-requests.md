@@ -50,7 +50,7 @@ git push origin feature/myfeature
   * 7. To avoid painful merge after huge modifications, don't forget to regularly get the modifications of the upstream develop into your develop branch and to merge this into your feature branch:  
 ```
 git checkout develop
-git pull upstream/develop
+git pull upstream develop
 git checkout feature/myFeature
 git merge develop
 ```
