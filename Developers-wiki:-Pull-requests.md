@@ -31,15 +31,28 @@ git clone https://github.com/<username>/mmg
 ```Shell
 git remote add upstream https://github.com/MmgTools/mmg
 ```
-  * 3. Create a new branch to develop your feature from the `develop` branch of the `upstream` repository:
+  * 3. Note that you can check your remote with `git remote -v`. You will need to fetch the upstream branch :  
 ```Shell
-git checkout -b feature/myFeature upstream/develop
+git fetch upstream
 ```
-  * 4. If you want, you can push your feature branch up to your repository:  
+  * 4. Create a new `develop` branch that points toward MmgTools/mmg `develop` branch:
 ```Shell
-git push origin myfeature
+git checkout -b develop upstream/develop
 ```
-  * 5. Contribute to the code. Don't forget to regularly merge the upstream develop branch into your feature branch:  
-`git pull upstream develop`
- to avoid painful merge after huge modifications;
-  * 6. open a [pull request](https://github.com/MmgTools/mmg/pulls) with title and detailed description.
+  * 5. Create a new branch for your feature from the `develop` branch:
+```Shell
+git checkout -b feature/myFeature develop
+```
+  * 6. If you want, you can push your feature branch up to your repository:  
+```Shell
+git push origin feature/myfeature
+```
+  * 7. To avoid painful merge after huge modifications, don't forget to regularly get the modifications of the upstream develop into your develop branch and to merge this into your feature branch:  
+```
+git checkout develop
+git pull upstream/develop
+git checkout feature/myFeature
+git merge develop
+```
+
+  * 8. open a [pull request](https://github.com/MmgTools/mmg/pulls) with title and detailed description.
