@@ -8,7 +8,7 @@ How to use our applications and libraries.
 [Developers wiki](https://github.com/MmgTools/Mmg/wiki/Developers-wiki)  
 Advanced configurations options for developpers and how to contribute to our project.
 
-[Tools for the libraries users](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users)  
+[Tools for the library users](https://github.com/MmgTools/mmg/wiki/Tools-for-the-mmg-libraries-users)  
 Useful tools to begin to use the mmg libraries.
 
 [Doxygen documentation](https://mmgtools.github.io/)  
