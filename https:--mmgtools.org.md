@@ -1,1 +1,1 @@
- For any information on mmg, please visit `https://mmgtools.org`
+For any information on mmg, please visit [mmgtools.org](https://mmgtools.org) 
